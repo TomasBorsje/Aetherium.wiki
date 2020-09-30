@@ -10,7 +10,7 @@ After taking damage, the next 3 instances of damage taken within 3 seconds will 
 ### ![](https://puu.sh/GxXZL/af3a1d188c.png) Soulcharger
 Gain 20 max mana when killing an enemy. Bonus mana lasts until you have not damaged an enemy for 10 seconds. Max 100 bonus mana.
 ### ![](https://puu.sh/GxY14/aea88591c9.png) Imbued Seedling
-Regenerate 2 health per second passively. Increased to 6 health per second when under 30% max hp.
+Regenerate 2 health per second passively. Increased to 6 health per second when under 30% max hp. Drops from spiked jungle slimes (2%).
 ### ![](https://puu.sh/GxY2b/761b9e1185.png) Wicked Scythe
 Your attacks deal 15% extra damage to enemies under 50% hp.
 ### ![](https://puu.sh/GxY2K/2113e6262e.png) Enchanted Cherry Blossom
