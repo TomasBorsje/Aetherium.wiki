@@ -8,4 +8,4 @@ A rare slime that drops money for each point of damage it takes. Can drop every 
 A spirit that can pass through walls and repeatedly dashes towards the player. 0.2% chance to drop the Arcane Comet.
 
 ### ![](https://i.imgur.com/KMitZ88.png) Otherworldly Observer (WIP)
-An eyeball that doesn't move and shoots shadowbeams at the player when they get too close. Spawns underground rarely.
+An eyeball that doesn't move and shoots shadowbeams at the player when they get too close. Spawns underground rarely (not yet, however).
