@@ -7,5 +7,5 @@ A rare slime that drops money for each point of damage it takes. Can drop every 
 ### ![](https://i.imgur.com/KMitZ88.png) Aether Spirit
 A spirit that can pass through walls and repeatedly dashes towards the player. 0.2% chance to drop the Arcane Comet.
 
-### ![](https://i.imgur.com/KMitZ88.png) Otherworldly Observer (WIP)
+### ![](https://puu.sh/GxY6t/7a61f2d43b.png) Otherworldly Observer (WIP)
 An eyeball that doesn't move and shoots shadowbeams at the player when they get too close. Spawns underground rarely (not yet, however).
