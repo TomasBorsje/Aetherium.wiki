@@ -3,7 +3,7 @@ Rapidly damaging the same enemy 3 times with no longer than 1.5 seconds between 
 ### ![](https://i.imgur.com/taDEVFr.png) Mana Leech
 Killing an enemy restores 30% of your **missing** mana. Found in Gold Chests (1/21 chance.)
 ### ![](https://puu.sh/GxY74/f935ebfe1d.png) Arcane Comet
-Damaging an enemy with a projectile fires an Arcane Comet that pierces and deals 70% of the attack's damage. 4 second cooldown. Rare drop from Aether Spirits and can also be crafted at an Aether Altar.
+Damaging an enemy with a projectile fires an arcane comet that pierces and deals 70% of the attack's damage. 4 second cooldown. Rare drop from Aether Spirits and can also be crafted at an Aether Altar.
 ### ![](https://puu.sh/GxXZt/3ceb8f63bf.png) Bone Plating
 After taking damage, the next 3 instances of damage taken within 3 seconds will deal 40% less damage. Does not affect lethal damage. 12 second cooldown.
 ### ![](https://puu.sh/GxXZL/af3a1d188c.png) Soulcharger
