@@ -1,5 +1,5 @@
 ### ![](https://i.imgur.com/xVa9iDD.png) Storm Cloud in a Bottle
-Rapidly damaging the same enemy 3 times with no longer than 1.5 seconds between each strike will echo the damage, repeating all the damage dealt in the previous 3 strikes. 5 second cooldown.
+Rapidly damaging the same enemy 3 times with no longer than 1.5 seconds between each strike will echo the damage, repeating all the damage dealt in the previous 3 strikes. 5 second cooldown. Very rare drop chance from Aether Slimes.
 ### ![](https://i.imgur.com/taDEVFr.png) Mana Leech
 Killing an enemy restores 30% of your **missing** mana. Found in Gold Chests (1/21 chance.)
 ### ![](https://puu.sh/GxY74/f935ebfe1d.png) Arcane Comet
