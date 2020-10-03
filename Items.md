@@ -12,7 +12,7 @@ Gain 20 max mana when killing an enemy. Bonus mana lasts until you have not dama
 Regenerate 2 health per second passively. Increased to 6 health per second when under 30% max hp. Drops from spiked jungle slimes (2%).
 ### ![](https://puu.sh/GxY2b/761b9e1185.png) Wicked Scythe
 Your attacks deal 15% extra damage to enemies under 50% hp. Found in Gold Chests (1/21 chance.)
-### ![](https://puu.sh/GxY2K/2113e6262e.png) Enchanted Cherry Blossom
+### ![](https://i.imgur.com/B8Na4wk.png) Enchanted Cherry Blossom
 Killing enemies makes them explode in a flurry of petals, each dealing 30% of the attack's damage. Found in Wooden Chests (1/7 chance).
 ### ![](https://i.imgur.com/CMNP7ib.png) Essence of Endurance
 Combines the effects of Bone Plating and Imbued Seedling. Crafted at a Tinker's Workshop.
