@@ -5,7 +5,7 @@ Killing an enemy restores 30% of your **missing** mana. Found in Gold Chests (1/
 ### ![](https://puu.sh/GxY74/f935ebfe1d.png) Arcane Comet
 Damaging an enemy with a projectile fires an arcane comet that pierces and deals 70% of the attack's damage. 4 second cooldown. Rare drop from Aether Spirits and can also be crafted at an Aether Altar.
 ### ![](https://puu.sh/GxXZt/3ceb8f63bf.png) Bone Plating
-After taking damage, the next 3 instances of damage taken within 3 seconds will deal 40% less damage. Does not affect lethal damage. 12 second cooldown.
+After taking damage, the next 3 instances of damage taken within 3 seconds will deal 40% less damage. Does not affect lethal damage. 12 second cooldown. Enemies are more likely to target you.
 ### ![](https://puu.sh/GxXZL/af3a1d188c.png) Soulcharger
 Gain 20 max mana when killing an enemy. Bonus mana lasts until you have not damaged an enemy for 10 seconds. Max 100 bonus mana. Found in Gold Chests (1/21 chance.)
 ### ![](https://puu.sh/GxY14/aea88591c9.png) Imbued Seedling
