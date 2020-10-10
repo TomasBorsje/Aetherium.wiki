@@ -1,13 +1,13 @@
 ### ![](https://i.imgur.com/ZeikGoA.png) ![](https://i.imgur.com/dnTcWCv.png) ![](https://i.imgur.com/KvzCtuT.png) Skyshard Weapons
 A set of weapons crafted with skyshards. Each weapon has a unique effect:
 
-Bow: Sometimes fires a skyshard arrow that bounces back towards the player upon hitting a tile.
+**Bow:** Sometimes fires a skyshard arrow that bounces back towards the player upon hitting a tile.
 
-Sword: Fires skyshard bolts that pierce. Right click to dash in the direction of your cursor.
+**Sword:** Fires skyshard bolts that pierce. Right click to dash in the direction of your cursor.
 
-Tome: Fires skyshard missiles that return to you after some time.
+**Tome:** Fires skyshard missiles that return to you after some time.
 
-Summoner Weapon: (None yet)
+**Summoner Weapon:** (None yet)
 
 ### ![](https://i.imgur.com/ab6ZKG4.png) Warped Locket
 Part of the new Warp system. Grants a 4% chance to instantly kill normal enemies when damaging them but also +50 warp. Drops from the Eye of Cthulhu.
