@@ -14,7 +14,7 @@ Part of the new Warp system. Grants a 4% chance to instantly kill normal enemies
 ### ![](https://i.imgur.com/trV9Mby.png) Voidtouched Heart
 Part of the new Warp system. Grants +16% increased damage but also +100 warp. Drops from the Wall of Flesh.
 ### ![](https://i.imgur.com/DZ0pJQD.png) Desert Rose
-A gun that shoots bullets exceedingly fast in a circle around the user. 66% chance to not consume ammo. Sold by the Arms Dealer in hardmode. Inspired by Samira's [Inferno Trigger.](https://youtu.be/NtUU7U9X5zk?t=151)
+A gun that shoots bullets exceedingly fast in a circle around the user. 88% chance to not consume ammo. Sold by the Arms Dealer in hardmode. Inspired by Samira's [Inferno Trigger.](https://youtu.be/NtUU7U9X5zk?t=151)
 ### ![](https://i.imgur.com/xVa9iDD.png) Storm Cloud in a Bottle
 Rapidly damaging the same enemy 3 times with no longer than 1.5 seconds between each strike will echo the damage, repeating all the damage dealt in the previous 3 strikes. 5 second cooldown. Very rare drop chance from Aether Slimes.
 ### ![](https://i.imgur.com/taDEVFr.png) Mana Leech
