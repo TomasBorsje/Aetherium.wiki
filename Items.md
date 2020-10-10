@@ -39,7 +39,5 @@ Combines the effects of Mana Leech and Soulcharger. Crafted at a Tinker's Worksh
 Found in Wooden Chests. Grants 3 defense and extra defense based on how fast you are moving. Enemies are more likely to target you.
 ### ![](https://i.imgur.com/ouYU4zN.png) ![](https://i.imgur.com/gCk4AL4.png) ![](https://i.imgur.com/Lh9wsN0.png) Crafting Materials
 Dropped by aether enemies, mined from sky islands, and crafted at aether altars.
-### ![](https://i.imgur.com/8OTEAAj.png) Skyshard Sword
-Sword crafted with skyshards that allows you to dash by right clicking. More weapons of this tier coming soon.
 ### ![](https://i.imgur.com/BwTPOjB.png) Aether Wisp in a Bottle
 A gift for players who download Aetherium. Appears in the starting inventory and can be equipped for a pet. Can also be crafted at an Aether Altar.
