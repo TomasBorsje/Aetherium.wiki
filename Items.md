@@ -26,7 +26,6 @@ Combines the effects of Bone Plating and Imbued Seedling. Crafted at a Tinker's 
 Combines the effects of Mana Leech and Soulcharger. Crafted at a Tinker's Workshop.
 ### ![](https://i.imgur.com/l3qhiuU.png) Dead Man's Plate
 Found in Wooden Chests. Grants 3 defense and extra defense based on how fast you are moving. Enemies are more likely to target you.
-### ![](https://i.imgur.com/BwTPOjB.png) Aether Wisp in a Bottle
 ### ![](https://i.imgur.com/ouYU4zN.png) ![](https://i.imgur.com/gCk4AL4.png) ![](https://i.imgur.com/Lh9wsN0.png) Crafting Materials
 Dropped from aether enemies, mined from sky islands, and crafted at aether altars.
 ### ![](https://i.imgur.com/8OTEAAj.png) Skyshard Sword
