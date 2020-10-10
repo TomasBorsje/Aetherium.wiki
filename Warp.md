@@ -20,4 +20,4 @@ Poisoned debuff.
 
 **Less than 50 but greater than 0 warp:**
 
-Whispers.
+_Whispers._
