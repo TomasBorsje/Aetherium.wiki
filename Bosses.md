@@ -1,7 +1,7 @@
 ## ![](https://i.imgur.com/cICEyy8.png) Elemental Slimes
 The slimes are summoned with a ![](https://i.imgur.com/CJCtbHe.png) Coalescent Gel on the surface and are intended to be fought around Queen Bee level.
 
-Each slime has its own attacks and corresponding weapon that can drop at the end of the fight and an expert exclusive accessory.
+Each slime has its own attacks and corresponding weapon that can drop at the end of the fight plus an expert exclusive accessory.
 
 Coalescent Gel can be crafted with 25 Gel, 3 Blobs of Aether, 1 Ash Block, 1 Sand Block, 1 Mud Block, and 1 Ice Block at a workbench.
 
