@@ -1,3 +1,6 @@
+### ![](https://i.imgur.com/Doeqy8o.png) Rainbow Rifle
+A rifle crafted with 12x ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d9/Hallowed_Bar.png/revision/latest/scale-to-width-down/30?cb=20200516213757) Hallowed Bars at a Mythril / Orichalcum anvil. Turns musket balls into homing chromatic bullets.
+
 ### ![](https://i.imgur.com/ZeikGoA.png) ![](https://i.imgur.com/dnTcWCv.png) ![](https://i.imgur.com/KvzCtuT.png) Skyshard Weapons
 A set of weapons crafted with skyshards. Each weapon has a unique effect:
 
