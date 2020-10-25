@@ -5,6 +5,8 @@ Each slime has its own attacks and corresponding weapon that can drop at the end
 
 Coalescent Gel can be crafted with 25 Gel, 3 Blobs of Aether, 1 Ash Block, 1 Sand Block, 1 Mud Block, and 1 Ice Block at a workbench.
 
+[🎶 Custom Fight Music: Camellia - Flamewall](https://www.youtube.com/watch?v=aYKN5_b7yVo)
+
 ## ![](https://i.imgur.com/NFYRumr.png) Drops:
 Two items will drop in total and they cannot be the same item, not including the expert accessory.
 ### ![](https://i.imgur.com/DZ0pJQD.png) Desert Rose
